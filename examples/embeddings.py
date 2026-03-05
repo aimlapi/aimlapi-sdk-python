@@ -1,8 +1,8 @@
-from aimlapi import AIMLAPI
 import numpy as np
 
-aimlapi = AIMLAPI()
+from aimlapi import AIMLAPI
 
+aimlapi = AIMLAPI()
 
 response = aimlapi.embeddings.create(
     model="text-embedding-3-small",
