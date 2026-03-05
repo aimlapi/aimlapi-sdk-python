@@ -1,6 +1,6 @@
 [project]
 name = "aimlapi-sdk-python"
-version = "v2.24.0"
+version = "v2.24.0rc1"
 description = "AI/ML API Python SDK"
 dynamic = ["readme"]
 license = "Apache-2.0"
